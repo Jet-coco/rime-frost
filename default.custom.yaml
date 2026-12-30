@@ -1,0 +1,10 @@
+patch:
+  schema_list:
+    - schema: rime_frost
+    - schema: bopomofo_tw
+  menu/page_size: 7
+  switcher/hotkeys:
+    - Control+grave
+    - F4
+  key_binder/bindings/+:
+    - { when: always, accept: Control+Shift+z, toggle: traditionalization }

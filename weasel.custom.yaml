@@ -1,0 +1,50 @@
+patch:
+  style:
+    color_scheme: xxd_ikea_blue_night
+    color_scheme_dark: xxd_ikea_blue_night
+    # font_face: "simfang,梦源黑体 SC，梦源宋体 SC，夢源明體 TC W18, 梦源宋体 SC W18，Dream Han Serif TC W18, Dream Han Serif SC W18"
+    font_face: "Noto Serif TC:bold, Noto Serif SC:bold, Microsoft YaHei UI, Segoe UI Emoji"
+    label_font_face: "Cambria:bold, Microsoft YaHei UI:semibold"
+    font_point: 12
+    label_font_point: 10
+    label_format: "%s"
+    horizontal: true
+    inline_preedit: true
+    layout:
+      align_type: center        # 文字与序号垂直居中对齐（可选 top / center / bottom）
+      max_height: 0             # 0 表示不限制最大高度
+      max_width: 0              # 0 表示不限制最大宽度
+      min_height: 0             # 最小高度
+      min_width: 140            # 最小宽度
+      border_width: 1           # 外框 1px 细腻描边
+      margin_x: 18              # 候选框左右外边距（需大于 hilite_padding_x）
+      margin_y: 10              # 候选框上下外边距（需大于 hilite_padding_y）
+      spacing: 10               # 预编辑行（非 inline 时）与候选行之间的间距
+      candidate_spacing: 16     # 各个候选词之间的间距
+      hilite_spacing: 6         # 序号与候选词文字之间的间距
+      hilite_padding: 4         # 高亮块基础内边距
+      hilite_padding_x: 8       # 高亮块左右内边距（胶囊左右留白）
+      hilite_padding_y: 4       # 高亮块上下内边距（胶囊上下留白）
+      shadow_radius: 0          # 阴影半径（Win11 原生窗口一般设为 0）
+      shadow_offset_x: 0        # 阴影 X 偏移
+      shadow_offset_y: 0        # 阴影 Y 偏移
+      corner_radius: 10         # 外框圆角（约等于 round_corner + margin 留白）
+      round_corner: 6           # 选中高亮胶囊的圆角
+
+  preset_color_schemes/+:
+    xxd_ikea_blue_night:
+      name: "xxd宜家蓝夜（深色）"
+      back_color: 0xB3141414
+      border_color: 0x40000000
+      shadow_color: 0x66000000
+      text_color: 0xD4D1CE
+      hilited_text_color: 0xFFFFFF
+      hilited_back_color: 0xE6A35800
+      hilited_candidate_back_color: 0xE6A35800
+      hilited_candidate_text_color: 0xFFFFFF
+      hilited_label_color: 0xFFFFFF
+      hilited_comment_text_color: 0x4CE2FF     # 亮黄注释/拼音 #FFE24C (BGR)
+      candidate_text_color: 0xE9E8E7
+      comment_text_color: 0xAAA49D
+      label_color: 0x1ADAFF
+      

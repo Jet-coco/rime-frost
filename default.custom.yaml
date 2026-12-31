@@ -8,3 +8,5 @@ patch:
     - F4
   key_binder/bindings/+:
     - { when: always, accept: Control+Shift+z, toggle: traditionalization }
+    - { when: has_menu, accept: Left, send: Up }
+    - { when: has_menu, accept: Right, send: Down }

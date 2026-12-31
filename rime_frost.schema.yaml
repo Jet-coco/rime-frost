@@ -83,6 +83,7 @@ engine:
     - lua_translator@*force_gc           # 暴力 GC
     - lua_translator@*calculator    # 计算器
     - lua_translator@*legal_id    # 身份证号码校验
+    - lua_translator@*bank_card   # 银行卡校验
   filters:
     - lua_filter@*is_in_user_dict # 用户词典的词加上一个*
     - lua_filter@*corrector                          # 错音错字提示
@@ -378,8 +379,9 @@ recognizer:
     unicode: "^U[a-f0-9]+"              # 脚本将自动获取第 2 个字符 U 作为触发前缀，响应 lua_translator@*unicode，输出 Unicode 字符
     number: "^R[0-9]+[.]?[0-9]*"        # 脚本将自动获取第 2 个字符 R 作为触发前缀，响应 lua_translator@*number_translator，数字金额大写
     gregorian_to_lunar: "^N[0-9]{1,8}"  # 脚本将自动获取第 2 个字符 N 作为触发前缀，响应 lua_translator@*lunar，公历转农历，输入 N20240115 得到「二〇二三年腊月初五」
-    calculator: "^[Vv].*$"              #计算器功能引导
-    legal_id: "^[Ii][0-9Xx]*$"         #身份证校验
+    calculator: "^[Vv].*$"              # 计算器功能引导
+    legal_id: "^[Ii][0-9Xx]*$"          # 身份证校验
+    bank_card: "^B[0-9]*$"              # 银行卡校验 
 
 # 从 default 继承快捷键
 key_binder:

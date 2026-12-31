@@ -84,6 +84,7 @@ engine:
     - lua_translator@*calculator    # 计算器
     - lua_translator@*legal_id    # 身份证号码校验
     - lua_translator@*bank_card   # 银行卡校验
+    - lua_translator@*date_calc  # 日期计算器
   filters:
     - lua_filter@*is_in_user_dict # 用户词典的词加上一个*
     - lua_filter@*corrector                          # 错音错字提示
@@ -382,6 +383,7 @@ recognizer:
     calculator: "^[Vv].*$"              # 计算器功能引导
     legal_id: "^[Ii][0-9Xx]*$"          # 身份证校验
     bank_card: "^B[0-9]*$"              # 银行卡校验 
+    date_calc: "^D[0-9+\\-dDwWmMyY]*$"  # 日期计算器
 
 # 从 default 继承快捷键
 key_binder:

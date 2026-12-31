@@ -108,7 +108,7 @@ local function calc_check_digit(first17)
 end
 
 local function translator(input, seg)
-    local raw = input:match("^[Ii]([%dXx]+)$")
+    local raw = input:match("^[I]([%dXx]+)$")
     if not raw then return end
 
     local code = raw:upper()

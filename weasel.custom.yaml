@@ -1,4 +1,19 @@
 patch:
+  app_options:
+    code.exe:                # VS Code
+      ascii_mode: true
+    windowsterminal.exe:     # Windows Terminal
+      ascii_mode: true
+    powershell.exe:          # PowerShell
+      ascii_mode: true
+    cmd.exe:                 # 命令提示符
+      ascii_mode: true
+    git-bash.exe:            # Git Bash
+      ascii_mode: true
+    # Word / WPS / 微信等需要默认中文的软件无需添加，或显式写 false
+    winword.exe:
+      ascii_mode: false
+
   style:
     color_scheme: xxd_ikea_blue_night
     color_scheme_dark: xxd_ikea_blue_night
